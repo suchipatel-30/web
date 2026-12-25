@@ -1,0 +1,36 @@
+:root{--red:#9E303B;--beige:#F5EBDD;--ivory:#FFFCF7;--rose:#D9A3A3;--ink:#493535}
+*{box-sizing:border-box}html{scroll-padding-top:60px}body{margin:0;background:var(--ivory);color:var(--ink);font:16px/1.7 Lora,Georgia,serif;text-align:center;overflow-x:hidden}
+h1,h2,h3{font-family:'Cormorant Garamond',serif;color:var(--red);line-height:1.2}h1{font-size:clamp(2rem,5vw,3.2rem)}h2{font-size:clamp(1.8rem,4vw,2.7rem)}button{font:inherit;color:inherit;cursor:pointer}
+section{padding:70px max(16px,calc(50% - 520px));opacity:0;translate:0 24px;transition:.8s}section.in{opacity:1;translate:none}section:nth-of-type(even){background:var(--beige)}
+.btn{background:var(--red);color:var(--ivory);border:0;border-radius:30px;padding:10px 24px;margin:6px}.huge{font-size:1.4rem;padding:18px 34px}
+input{font:inherit;padding:10px 18px;border-radius:30px;border:1px solid var(--rose)}
+.floaters{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:1}.floaters i{position:absolute;bottom:-40px;color:var(--rose);opacity:.55;animation:rise 18s linear infinite}@keyframes rise{to{transform:translateY(-110vh) rotate(180deg)}}
+.gate{min-height:100vh;display:grid;place-content:center;justify-items:center;padding:20px;background:radial-gradient(var(--ivory),var(--beige))}
+.envelope{position:relative;width:120px;height:80px;background:var(--rose);border-radius:6px;margin:auto}.big{width:220px;height:140px;margin-top:50px}
+.flap{position:absolute;inset:0 0 40% 0;background:var(--red);clip-path:polygon(0 0,100% 0,50% 100%);transform-origin:top;transition:.6s;z-index:2}.open .flap{transform:rotateX(180deg);z-index:0}
+.seal{position:absolute;top:45%;left:0;right:0;color:var(--ivory);font-size:26px;z-index:3}.paper{position:absolute;inset:14px;background:var(--ivory);transition:1s .4s;font-family:Caveat;font-size:26px}.open .paper{translate:0 -70px}
+.shake{animation:shake .4s}@keyframes shake{25%{translate:-10px}75%{translate:10px}}.pop{animation:pop .5s}@keyframes pop{from{opacity:0;scale:.7}}
+nav{position:sticky;top:0;z-index:5;background:var(--ivory);border-bottom:1px solid var(--rose);padding:8px}nav div button{background:none;border:0;padding:6px 8px;font-size:14px}nav .active{color:var(--red);border-bottom:2px solid var(--red)}.menu{display:none}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:center}
+.card{background:var(--ivory);border:1px solid var(--rose);border-radius:14px;padding:24px;box-shadow:0 12px 30px #49353520}
+.paperbg{background:repeating-linear-gradient(var(--beige) 0 29px,#d9a3a355 29px 30px);border-radius:4px}.wide{max-width:720px;margin:auto}
+.typed{white-space:pre-line;text-align:left}.ghost{visibility:hidden}.sign{font:600 2rem Caveat,cursive;color:var(--red);rotate:-3deg}.giant{font-size:90px;color:var(--red);line-height:1}
+.photo{display:grid;place-items:center;width:100%;aspect-ratio:4/5;padding:0;overflow:hidden;background:var(--beige);border:2px dashed var(--rose);border-radius:8px}.photo img{width:100%;height:100%;object-fit:cover;transition:.5s}.photo:hover img{scale:1.07}
+figure{margin:0}small{display:block;opacity:.7}
+.masonry{columns:3 220px;gap:16px}.masonry figure{break-inside:avoid;margin-bottom:16px}.masonry .wide .photo{aspect-ratio:4/3}.masonry .square .photo{aspect-ratio:1}
+.timeline{list-style:none;padding:0;max-width:520px;margin:40px auto}.timeline li{display:flex;gap:20px;align-items:center;border-left:2px solid var(--red);padding:12px 20px;text-align:left}.timeline .photo{width:110px;flex:none}
+.slider{margin:0 auto 40px}.view{overflow:hidden}.track{display:flex;transition:transform .7s}.track figure{flex:0 0 100%;padding:8px}
+.slider.wide{max-width:100%}.wide .photo{aspect-ratio:16/9}.polaroid{max-width:360px}.polaroid figure{background:#fff;padding:18px 18px 30px;font:600 1.4rem Caveat}.polaroid .photo{aspect-ratio:1}.portrait{max-width:280px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;align-items:start}
+.flip{height:180px;background:none;border:0;padding:0;perspective:800px}.flip div{position:relative;height:100%;transition:.7s;transform-style:preserve-3d}.flip.on div{transform:rotateY(180deg)}
+.flip span{position:absolute;inset:0;display:grid;place-content:center;padding:16px;border-radius:14px;backface-visibility:hidden;background:var(--red);color:var(--ivory);font-size:1.2rem}.flip span+span{background:var(--beige);color:var(--ink);border:1px solid var(--red);transform:rotateY(180deg)}
+.secret{background:var(--ivory);border:1px solid var(--rose);border-radius:14px;padding:22px}
+.meter{position:relative;font-size:200px;line-height:1.1;height:220px}.meter span{position:absolute;inset:0;color:var(--rose);transition:.1s}.meter span+span{color:var(--red)}.big-text{font:700 2.4rem 'Cormorant Garamond';color:var(--red)}
+.chat p{width:fit-content;max-width:85%;padding:8px 14px;border-radius:18px;text-align:left}.me{background:var(--beige)}.you{background:var(--red);color:var(--ivory);margin-left:auto}.chat .photo{width:120px}
+.opt{display:block;width:100%;margin:8px 0;padding:8px;border-radius:8px;border:1px solid var(--rose);background:var(--ivory)}.right{background:#cfe6c8;animation:pop .4s}.wrong{background:var(--rose);animation:shake .4s}
+.arena{position:relative;height:260px;background:var(--beige);border-radius:10px;overflow:hidden}.arena p{padding:60px 16px}.heart{position:absolute;background:none;border:0;color:var(--red);line-height:1}
+.overlay{position:fixed;inset:0;z-index:10;background:#493535f2;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:20px;animation:pop .5s}.overlay>img{max-width:90vw;max-height:75vh}.overlay h2{color:var(--ivory);max-width:640px;text-shadow:0 0 20px var(--rose)}.overlay>.photo{width:220px}
+.fab{position:fixed;right:14px;bottom:14px;z-index:6;display:grid;gap:8px}.fab button{width:46px;height:46px;border-radius:50%;border:0;background:var(--red);color:var(--ivory)}
+footer{padding:40px;background:var(--red);color:var(--ivory)}
+@media(max-width:760px){.two{grid-template-columns:1fr}.menu{display:inline-block}nav div{display:none}nav div.show{display:grid}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
